@@ -1814,7 +1814,7 @@ pre code {
 .container {
   margin: 0 auto;
   max-width: calc(100% - 4.5em);
-  width: 45em;
+  width: 50em;
 }
 
 .container.xsmall {
@@ -1889,6 +1889,7 @@ header h6 + p {
 header.major h2 {
   color: #e5ddd2;
   font-size: 3.5em;
+  margin-bottom: 0.5em;
 }
 
 header.major h2 + p {
@@ -2168,6 +2169,7 @@ input[type="radio"] + label:before {
   left: 0;
   width: 100%;
   height: 100%;
+  image-rendering: -webkit-optimize-contrast;
 }
 
 .image[data-position="top left"] img {
@@ -2300,11 +2302,22 @@ input[type="radio"] + label:before {
 
 .image.main {
   display: block;
-  height: 20em;
+  height: 25em;
   border-radius: 0;
 }
 
 .image.main img {
+  border-radius: 0;
+}
+
+.image.secondary {
+  display: block;
+  width: 24em;
+  height: 16em;
+  border-radius: 0;
+}
+
+.image.secondary img {
   border-radius: 0;
 }
 
@@ -2946,18 +2959,22 @@ input[type="button"]:disabled,
 }
 
 #main > section > .container {
-  padding: 6em 0 4em 0;
+  padding: 4em 0 4em 0;
 
   .when-and-where-content-wrapper {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
+
+    h3 {
+      margin-bottom: 0.2em;
+    }
 
     p {
       margin: 0;
     }
 
     .where-content {
-      width: 10rem;
+      margin-top: 1rem;
     }
   }
 }
