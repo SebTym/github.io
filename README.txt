@@ -1,4 +1,4 @@
-A website for the March Hares HEMA competetion based in the south west of the UK.
+A website for the March Hares, A HEMA competition and workshop weekend based in the South-West of the UK.
 
 Credits:
 	Photos:
@@ -12,5 +12,5 @@ Credits:
 		jQuery (jquery.com)
 		Scrollex (github.com/ajlkn/jquery.scrollex)
 		Responsive Tools (github.com/ajlkn/responsive-tools)
-		
+
 	Based on a template by html5up.net | @ajlkn
