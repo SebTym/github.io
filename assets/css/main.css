@@ -2963,6 +2963,7 @@ input[type="button"]:disabled,
 
   .when-and-where-content-wrapper {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
 
     h3 {
@@ -2975,11 +2976,13 @@ input[type="button"]:disabled,
 
     .where-content {
       margin-top: 1rem;
+      margin-bottom: 0.5rem;
     }
   }
 
   .tickets-content-wrapper {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     gap: 2rem;
@@ -2993,9 +2996,34 @@ input[type="button"]:disabled,
     }
 
     .tickets-content {
-      width: 27rem;
+      max-width: 27rem;
       font-size: 1.5rem;
+      margin-bottom: 2rem;
     }
+  }
+
+  .prizes-content {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+  }
+
+  .prizes-images-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .sponsors-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .logo img {
+    object-fit: contain;
   }
 
   .gallery-wrapper {
@@ -3024,6 +3052,7 @@ input[type="button"]:disabled,
   color: #c0c0c0;
   overflow: hidden;
   padding: 4em 0 2em 0;
+  margin-top: 1rem;
 }
 
 #footer .copyright {
@@ -3403,7 +3432,7 @@ input[type="button"]:disabled,
   /* Main */
 
   #main > section > .container {
-    padding: 2em 0 0 0;
+    padding: 2em 0 1rem 0;
   }
 
   /* Footer */
